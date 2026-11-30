@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SAMSUNG EXPERIENCE — Zamonaviy texnologiyalar, Galaxy AI ekotizimi va innovatsion qurilmalar ko'rgazmasi (Frontend Demo)." />
+  <meta name="theme-color" content="#1428A0" />
+  <title>SAMSUNG EXPERIENCE | Innovatsion Texnologiyalar Do‘koni </title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body> 
+  <!-- Page Loader -->
+  <div id="pageLoader" class="page-loader" aria-hidden="true">
+    <div class="loader-content">
+      <span class="loader-brand">SAMSUNG <small>EXPERIENCE</small></span>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Top Demo Notice Bar -->
+  <div class="top-notice" role="region" aria-label="Sayt ma'lumoti">
+    <div class="container top-notice-inner">
+      <p><strong>KONSEPT:</strong> Barcha narxlar, aksiyalar va texnik ko‘rsatkichlar namunaviy maqsadda ko‘rsatilgan. Rasmiy Samsung sayti emas.</p>
+      <div class="top-notice-actions">
+        <a href="#special-offers">Maxsus takliflar</a>
+        <span>|</span>
+        <a href="#faq">Yordam</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header & Mega Menu -->
+  <header id="mainHeader" class="main-header">
+    <div class="container navbar">
+      <!-- Brand Logo -->
+      <a href="#hero" class="brand-logo" aria-label="Samsung Experience Bosh sahifa">
+        <span class="logo-wordmark">SAMSUNG</span>
+        <span class="logo-sub">EXPERIENCE</span>
+      </a>
+
+      <!-- Primary Navigation -->
+      <nav class="primary-nav" aria-label="Asosiy navigatsiya">
+        <ul class="nav-list">
+          <li class="nav-item has-mega" data-mega="mobile">
+            <button type="button" class="nav-link" aria-expanded="false">Mobile</button>
+          </li>
+          <li class="nav-item has-mega" data-mega="tv-audio">
+            <button type="button" class="nav-link" aria-expanded="false">TV &amp; Audio</button>
+          </li>
+          <li class="nav-item has-mega" data-mega="appliances">
+            <button type="button" class="nav-link" aria-expanded="false">Home Appliances</button>
+          </li>
+          <li class="nav-item has-mega" data-mega="computing">
+            <button type="button" class="nav-link" aria-expanded="false">Computing</button>
+          </li>
+          <li class="nav-item">
+            <a href="#catalog" class="nav-link filter-trigger" data-category="Monitors">Displays</a>
+          </li>
+          <li class="nav-item">
+            <a href="#catalog" class="nav-link filter-trigger" data-category="Accessories">Accessories</a>
+          </li>
+          <li class="nav-item">
+            <a href="#faq" class="nav-link">Support</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Navbar Utility Actions -->
+      <div class="nav-actions">
+        <button type="button" id="openSearchBtn" class="icon-btn" aria-label="Qidiruvni ochish" title="Qidirish (Ctrl+K)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+
+        <button type="button" id="themeToggleBtn" class="icon-btn" aria-label="Tungi yoki kunduzgi rejim" title="Mavzuni o‘zgartirish">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+
+        <button type="button" id="openWishlistBtn" class="icon-btn badge-btn" aria-label="Sevimlilar ro‘yxati" title="Sevimlilar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          <span id="wishlistBadge" class="badge">0</span>
+        </button>
+
+        <button type="button" id="openAccountBtn" class="icon-btn" aria-label="Foydalanuvchi profili" title="Hisob (Demo)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+
+        <button type="button" id="openCartBtn" class="icon-btn badge-btn" aria-label="Xarid savati" title="Savat">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          <span id="cartBadge" class="badge">0</span>
+        </button>
+
+        <button type="button" id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Mobil menyu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Desktop Mega Menu Panel -->
+    <div id="megaMenu" class="mega-menu" aria-hidden="true">
+      <div class="container mega-menu-inner" id="megaMenuContent">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside id="mobileDrawer" class="drawer drawer-left" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="brand-logo"><span class="logo-wordmark">SAMSUNG</span></span>
+      <button type="button" class="icon-btn close-drawer" data-close="mobileDrawer" aria-label="Menyuni yopish">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div class="mobile-nav-group">
+        <p class="mobile-nav-label">Kategoriyalar</p>
+        <ul class="mobile-nav-links" id="mobileCategoryLinks">
+          <!-- Populated dynamically -->
+        </ul>
+      </div>
+      <div class="mobile-nav-group">
+        <p class="mobile-nav-label">Bo‘limlar</p>
+        <ul class="mobile-nav-links">
+          <li><a href="#featured" class="mobile-link">Tanlangan mahsulotlar</a></li>
+          <li><a href="#galaxy-ai" class="mobile-link">Galaxy AI</a></li>
+          <li><a href="#ecosystem" class="mobile-link">Samsung Ecosystem</a></li>
+          <li><a href="#special-offers" class="mobile-link">Maxsus takliflar</a></li>
+          <li><a href="#faq" class="mobile-link">Ko‘p beriladigan savollar</a></li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <!-- HERO CAROUSEL SECTION -->
+    <section id="hero" class="hero-section" aria-label="Asosiy taqdimot slaydshou">
+      <div class="hero-ambient-bg" aria-hidden="true">
+        <div class="ambient-orb orb-1"></div>
+        <div class="ambient-orb orb-2"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div id="heroSlider" class="hero-slider" role="region" aria-roledescription="carousel">
+          <!-- Slides injected by JS -->
+        </div>
+
+        <!-- Hero Controls -->
+        <div class="hero-controls">
+          <button type="button" id="heroPrev" class="hero-arrow" aria-label="Oldingi slayd">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <div id="heroDots" class="hero-dots" role="tablist" aria-label="Slaydlarni tanlash"></div>
+          <button type="button" id="heroNext" class="hero-arrow" aria-label="Keyingi slayd">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK CATEGORY STRIP (10 Categories) -->
+    <section class="categories-section section-padding" aria-label="Mahsulot toifalari">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Barcha Toifalar</span>
+            <h2>Innovatsiyalar dunyosini kashf eting</h2>
+          </div>
+          <a href="#catalog" class="text-link">Barcha 52 ta mahsulotni ko‘rish &rarr;</a>
+        </div>
+        <div id="categoryGrid" class="category-grid reveal">
+          <!-- 10 Categories rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED / BEST SELLERS / NEW ARRIVALS TABS -->
+    <section id="featured" class="showcase-section section-padding bg-alt">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Diqqat markazida</span>
+          <h2>Eng sara Samsung qurilmalari</h2>
+          <div class="pill-tabs" role="tablist" aria-label="Saralangan to‘plamlar">
+            <button type="button" class="pill-tab active" data-showcase="featured" role="tab" aria-selected="true">Featured Products</button>
+            <button type="button" class="pill-tab" data-showcase="bestseller" role="tab" aria-selected="false">Best Sellers</button>
+            <button type="button" class="pill-tab" data-showcase="new" role="tab" aria-selected="false">New Arrivals</button>
+          </div>
+        </div>
+        <div id="showcaseGrid" class="products-grid reveal">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIAL OFFERS BANNER -->
+    <section id="special-offers" class="offers-section section-padding">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Maxsus Takliflar  </span>
+            <h2>Chegirmalar va Ekotizim To‘plamlari</h2>
+          </div>
+          <span class="demo-tag">Namunaviy aksiya narxlari</span>
+        </div>
+
+        <div class="offers-bento reveal">
+          <article class="offer-card offer-primary">
+            <div class="offer-content">
+              <span class="offer-badge">-15% CHEGIRMA</span>
+              <h3>Galaxy S26 Ultra + Galaxy Watch8 Classic</h3>
+              <p>Flagman smartfon va aqlli soatni birgalikda xarid qiling va qo‘shimcha bonuslarga ega bo‘ling.</p>
+              <button type="button" class="btn btn-light quick-cat-btn" data-category="Smartphones">Smartfonlarni ko‘rish</button>
+            </div>
+            <div class="offer-visual" id="offerVisual1"></div>
+          </article>
+
+          <article class="offer-card offer-secondary">
+            <div class="offer-content">
+              <span class="offer-badge">UY KINOTEATRI</span>
+              <h3>Neo QLED 8K &amp; Q-Series Soundbar</h3>
+              <p>Sun’iy intellektga asoslangan 8K tasvir tiniqligi va Dolby Atmos fazoviy ovoz uyg‘unligi.</p>
+              <button type="button" class="btn btn-primary quick-cat-btn" data-category="Samsung TVs">TV katalogi</button>
+            </div>
+            <div class="offer-visual" id="offerVisual2"></div>
+          </article>
+
+          <article class="offer-card offer-tertiary">
+            <div class="offer-content">
+              <span class="offer-badge">Bespoke AI</span>
+              <h3>Aqlli Uy Texnikasi</h3>
+              <p>Energiya tejovchi Bespoke muzlatkich va AI Ecobubble kir yuvish mashinalari.</p>
+              <button type="button" class="btn btn-outline quick-cat-btn" data-category="Refrigerators">Texnikalarni ko‘rish</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL PRODUCT CATALOG WITH FILTERS & SORT -->
+    <section id="catalog" class="catalog-section section-padding bg-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">To‘liq Katalog</span>
+            <h2>Barcha Samsung Mahsulotlari</h2>
+          </div>
+          <p class="catalog-counter" id="catalogCounter">52 ta mahsulot ko‘rsatilmoqda</p>
+        </div>
+
+        <!-- Filter & Sort Bar -->
+        <div class="filter-toolbar glass-panel reveal">
+          <div class="filter-group">
+            <label for="filterCategory">Toifa</label>
+            <select id="filterCategory" class="form-select">
+              <option value="All">Barcha toifalar (10)</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filterPrice">Narx oralig‘i (Demo)</label>
+            <select id="filterPrice" class="form-select">
+              <option value="all">Barcha narxlar</option>
+              <option value="0-300">$300 gacha</option>
+              <option value="300-800">$300 – $800</option>
+              <option value="800-1500">$800 – $1,500</option>
+              <option value="1500-99999">$1,500 dan yuqori</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filterBrand">Seriya / Brend</label>
+            <select id="filterBrand" class="form-select">
+              <option value="All">Barcha seriyalar</option>
+              <option value="Samsung Galaxy">Samsung Galaxy</option>
+              <option value="Samsung Bespoke">Samsung Bespoke</option>
+              <option value="Samsung Odyssey">Samsung Odyssey</option>
+              <option value="Samsung Vision">Samsung Vision / TV</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filterRating">Minimal reyting</label>
+            <select id="filterRating" class="form-select">
+              <option value="0">Barcha reytinglar</option>
+              <option value="4.8">4.8 ★ va yuqori</option>
+              <option value="4.6">4.6 ★ va yuqori</option>
+              <option value="4.4">4.4 ★ va yuqori</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="sortProducts">Saralash</label>
+            <select id="sortProducts" class="form-select">
+              <option value="popular">Eng mashhur (Most Popular)</option>
+              <option value="newest">Eng yangilari (Newest)</option>
+              <option value="price-asc">Narx: Arzondan qimmatga</option>
+              <option value="price-desc">Narx: Qimmatdan arzonga</option>
+            </select>
+          </div>
+
+          <div class="filter-actions">
+            <button type="button" id="resetFiltersBtn" class="btn btn-ghost">Tozalash</button>
+          </div>
+        </div>
+
+        <!-- Inline Quick Search inside Catalog -->
+        <div class="catalog-search-bar reveal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="catalogSearchInput" placeholder="Katalog ichidan tezkor qidirish (masalan: Galaxy S26, OLED, 27 inch, Buds)..." aria-label="Katalog ichidan qidirish" />
+          <button type="button" id="clearCatalogSearch" class="clear-input-btn" hidden>&times;</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="catalogGrid" class="products-grid">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Pagination / Load More -->
+        <div class="catalog-footer">
+          <button type="button" id="loadMoreBtn" class="btn btn-outline">Yana mahsulotlarni yuklash</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALAXY AI EXPERIENCE SECTION -->
+    <section id="galaxy-ai" class="ai-section section-padding">
+      <div class="container">
+        <div class="ai-banner reveal">
+          <div class="ai-text">
+            <span class="ai-pill">✨ Galaxy AI — Keyingi Avlod Intellekti</span>
+            <h2>Kundalik vazifalaringizni sun’iy intellekt bilan soddalashtiring</h2>
+            <p>Live Translate, Note Assist, Circle to Search va ProVisual Engine endi nafaqat smartfonlarda, balki planshetlar, noutbuklar va maishiy texnikalarda ham uyg‘un ishlaydi.</p>
+            <div class="ai-features-list">
+              <div class="ai-feat">
+                <strong>Live Translate</strong>
+                <span>Qo‘ng‘iroqlar va xabarlarni real vaqt rejimida tarjima qilish</span>
+              </div>
+              <div class="ai-feat">
+                <strong>Photo Assist</strong>
+                <span>Generativ tahrirlash va professional kadrlarni bir teginishda yaratish</span>
+              </div>
+              <div class="ai-feat">
+                <strong>AI Energy Mode</strong>
+                <span>SmartThings orqali elektr sarfini aqlli optimallashtirish</span>
+              </div>
+            </div>
+            <div class="ai-cta">
+              <button type="button" class="btn btn-primary quick-cat-btn" data-category="Smartphones">Galaxy AI qurilmalarini tanlash</button>
+            </div>
+          </div>
+          <div class="ai-interactive-card glass-panel">
+            <div class="ai-demo-header">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="ai-demo-title">Galaxy AI Live Assistant (Demo)</span>
+            </div>
+            <div class="ai-demo-body" id="aiDemoSwitcher">
+              <div class="ai-prompt-buttons">
+                <button type="button" class="ai-chip active" data-ai-mode="translate">Live Translate</button>
+                <button type="button" class="ai-chip" data-ai-mode="photo">ProVisual Zoom</button>
+                <button type="button" class="ai-chip" data-ai-mode="smartthings">SmartThings AI</button>
+              </div>
+              <div class="ai-output-box" id="aiOutputBox">
+                <p class="ai-tag">Real-vaqt tarjima faol</p>
+                <p class="ai-quote">“Salom! Ertaga soat 10:00 da uchrashuvimiz bormi?” &rarr; <strong>“Hello! Do we have our meeting tomorrow at 10:00 AM?”</strong></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAMSUNG ECOSYSTEM -->
+    <section id="ecosystem" class="ecosystem-section section-padding bg-alt">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Uzluksiz Ulanish</span>
+          <h2>Samsung Galaxy Ekotizimi</h2>
+          <p class="section-desc">Bir qurilmada boshlangan ishni ikkinchisida davom ettiring. Auto Switch, Quick Share va Multi Control texnologiyalari.</p>
+        </div>
+
+        <div class="ecosystem-grid reveal">
+          <div class="eco-card">
+            <div class="eco-icon">📱 + 💻</div>
+            <h3>Multi Control</h3>
+            <p>Galaxy Book klaviaturasi va sichqonchasi bilan Galaxy Tab va smartfoningizni bitta ekrandek boshqaring.</p>
+            <button type="button" class="text-link quick-cat-btn" data-category="Laptops">Galaxy Book ko‘rish &rarr;</button>
+          </div>
+          <div class="eco-card">
+            <div class="eco-icon">🎧 + 📺</div>
+            <h3>360 Audio &amp; Auto Switch</h3>
+            <p>Galaxy Buds3 Pro planshetda film ko‘rayotganingizda kiruvchi qo‘ng‘iroq kelishi bilan avtomatik smartfonga ulanadi.</p>
+            <button type="button" class="text-link quick-cat-btn" data-category="Galaxy Buds">Galaxy Buds ko‘rish &rarr;</button>
+          </div>
+          <div class="eco-card">
+            <div class="eco-icon">⌚ + ❤️</div>
+            <h3>Samsung Health &amp; Energy Score</h3>
+            <p>Galaxy Watch8 uyqu, yurak urishi va faollik ko‘rsatkichlarini tahlil qilib kunlik tavsiyalar beradi.</p>
+            <button type="button" class="text-link quick-cat-btn" data-category="Smart Watches">Galaxy Watch ko‘rish &rarr;</button>
+          </div>
+          <div class="eco-card">
+            <div class="eco-icon">🏠 + ❄️</div>
+            <h3>SmartThings Home</h3>
+            <p>Muzlatkich, kir yuvish mashinasi va televizorni bitta ilova orqali masofadan boshqaring.</p>
+            <button type="button" class="text-link quick-cat-btn" data-category="Washing Machines">Maishiy texnika &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY SAMSUNG? -->
+    <section class="why-section section-padding">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Afzalliklar</span>
+          <h2>Nima uchun Samsung Experience?</h2>
+        </div>
+        <div class="why-grid reveal">
+          <div class="why-item">
+            <div class="why-num">01</div>
+            <h3>7 yillik OS va xavfsizlik yangilanishlari</h3>
+            <p>Flagman Galaxy qurilmalari uzoq yillar davomida eng so‘nggi Android va One UI imkoniyatlariga ega bo‘ladi.</p>
+          </div>
+          <div class="why-item">
+            <div class="why-num">02</div>
+            <h3>Samsung Knox xavfsizlik platformasi</h3>
+            <p>Apparat darajasidagi shifrlash shaxsiy ma’lumotlaringiz va parollaringizni ishonchli himoya qiladi.</p>
+          </div>
+          <div class="why-item">
+            <div class="why-num">03</div>
+            <h3>Ekologik barqaror dizayn</h3>
+            <p>Qayta ishlangan alyuminiy, shisha va okean plastiklaridan foydalangan holda yaratilgan premium korpuslar.</p>
+          </div>
+          <div class="why-item">
+            <div class="why-num">04</div>
+            <h3>24/7 Premium mijozlarni qo‘llab-quvvatlash</h3>
+            <p>Samsung Care+ va masofaviy diagnostika xizmati orqali har qanday savolga tezkor yechim.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMER REVIEWS -->
+    <section class="reviews-section section-padding bg-alt">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Foydalanuvchilar Fikri (Demo)</span>
+          <h2>Mijozlarimiz tajribasi</h2>
+        </div>
+        <div class="reviews-grid reveal">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 yulduz">★★★★★</div>
+            <p>“Galaxy S26 Ultra kamerasi va Titanium korpusi shunchaki mukammal. S Pen bilan eslatmalar yozish ish samaradorligimni ikki baravar oshirdi.”</p>
+            <div class="review-author">
+              <strong>Sardor Rahimov</strong>
+              <span>Toshkent • Galaxy S26 Ultra (Demo sharh)</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 yulduz">★★★★★</div>
+            <p>“Odyssey OLED G9 monitori dasturlash va o‘yinlar uchun aql bovar qilmas darajada tiniq. Ranglar uzatish aniqligi eng yuqori darajada.”</p>
+            <div class="review-author">
+              <strong>Malika Karimova</strong>
+              <span>Samarqand • Odyssey OLED G9 (Demo sharh)</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 yulduz">★★★★★</div>
+            <p>“Bespoke AI muzlatkichi va kir yuvish mashinasi juda jim ishlaydi. SmartThings ilovasi orqali barchasini nazorat qilish juda qulay.”</p>
+            <div class="review-author">
+              <strong>Jamshid Aliyev</strong>
+              <span>Buxoro • Bespoke AI Series (Demo sharh)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section id="faq" class="faq-section section-padding">
+      <div class="container faq-container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Yordam Markazi</span>
+          <h2>Ko‘p beriladigan savollar (FAQ)</h2>
+        </div>
+
+        <div class="faq-list reveal" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Ushbu sayt Samsung kompaniyasining rasmiy internet-do‘konimi?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yo‘q. <strong>SAMSUNG EXPERIENCE</strong> — bu zamonaviy frontend arxitekturasi, UI/UX dizayn va JavaScript funksionalligini namoyish etuvchi mustaqil konsept loyiha (Demo). Haqiqiy moliyaviy to‘lovlar amalga oshirilmaydi.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Savat va sevimlilar ro‘yxatidagi ma’lumotlar saqlanib qoladimi?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Ha! Savatga qo‘shilgan mahsulotlar, ularning soni, sevimlilar (Wishlist) ro‘yxati hamda tanlangan Light/Dark mavzu brauzeringizning <code>LocalStorage</code> xotirasida saqlanadi va sahifa yangilanganda ham o‘chib ketmaydi.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Mahsulot rangi va xotira hajmini o‘zgartirish mumkinmi?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Albatta. Istalgan mahsulot kartochkasidagi <strong>“Batafsil”</strong> (View Details) tugmasini bosing. Ochilgan oynada qurilma rangi, xotira sig‘imi (masalan, 256GB, 512GB, 1TB) va miqdorini tanlab savatga qo‘shishingiz mumkin.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Klaviatura yordamida tezkor qidiruv bormi?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Ha, saytning istalgan joyida <kbd>Ctrl + K</kbd> (yoki Mac’da <kbd>Cmd + K</kbd>) tugmalarini bosish orqali real-vaqt qidiruv oynasini ochishingiz, <kbd>Esc</kbd> tugmasi bilan esa barcha ochiq modal oynalarni yopishingiz mumkin.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section section-padding bg-alt">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <div class="newsletter-text">
+            <span class="eyebrow">Yangiliklardan xabardor bo‘ling</span>
+            <h2>Galaxy Unpacked va maxsus takliflarga obuna bo‘ling</h2>
+            <p>Yangi mahsulotlar taqdimoti va eksklyuziv chegirmalar haqida birinchi bo‘lib bilib oling (Frontend Demo).</p>
+          </div>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <div class="input-row">
+              <input type="email" id="newsletterEmail" placeholder="Elektron pochtangizni kiriting..." required aria-label="Elektron pochta manzili" />
+              <button type="submit" class="btn btn-primary">Obuna bo‘lish</button>
+            </div>
+            <p id="newsletterFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo">
+            <span class="logo-wordmark">SAMSUNG</span>
+            <span class="logo-sub">EXPERIENCE</span>
+          </a>
+          <p class="footer-about">Innovatsion texnologiyalar, sun’iy intellekt ekotizimi va kelajak dizaynini birlashtirgan raqamli ko‘rgazma platformasi (Demo loyiha).</p>
+          <div class="social-links" aria-label="Ijtimoiy tarmoqlar">
+            <a href="#hero" class="social-link" aria-label="YouTube" title="YouTube (Demo)">YT</a>
+            <a href="#hero" class="social-link" aria-label="Instagram" title="Instagram (Demo)">IG</a>
+            <a href="#hero" class="social-link" aria-label="X Twitter" title="X (Demo)">X</a>
+            <a href="#hero" class="social-link" aria-label="Telegram" title="Telegram (Demo)">TG</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Mahsulotlar</h4>
+          <ul>
+            <li><a href="#catalog" class="filter-trigger" data-category="Smartphones">Smartphones</a></li>
+            <li><a href="#catalog" class="filter-trigger" data-category="Tablets">Tablets</a></li>
+            <li><a href="#catalog" class="filter-trigger" data-category="Smart Watches">Smart Watches</a></li>
+            <li><a href="#catalog" class="filter-trigger" data-category="Galaxy Buds">Galaxy Buds</a></li>
+            <li><a href="#catalog" class="filter-trigger" data-category="Samsung TVs">Samsung TVs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Uy va Ofis</h4>
+          <ul>
+            <li><a href="#catalog" class="filter-trigger" data-category="Monitors">Monitors</a></li>
+            <li><a href="#catalog" class="filter-trigger" data-category="Laptops">Laptops</a></li>
+            <li><a href="#catalog" class="filter-trigger" data-category="Refrigerators">Refrigerators</a></li>
+            <li><a href="#catalog" class="filter-trigger" data-category="Washing Machines">Washing Machines</a></li>
+            <li><a href="#catalog" class="filter-trigger" data-category="Accessories">Accessories</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Qo‘llab-quvvatlash</h4>
+          <ul>
+            <li><a href="#galaxy-ai">Galaxy AI imkoniyatlari</a></li>
+            <li><a href="#ecosystem">Samsung Ecosystem</a></li>
+            <li><a href="#faq">Ko‘p beriladigan savollar</a></li>
+            <li><a href="#special-offers">Maxsus aksiyalar</a></li>
+            <li><button type="button" class="footer-btn-link" id="footerContactBtn">Biz bilan bog‘lanish</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 SAMSUNG EXPERIENCE (Frontend UI/UX Demo). Barcha savdo belgilari tegishli egalariga mansub.</p>
+        <div class="footer-legal">
+          <button type="button" class="footer-btn-link legal-trigger" data-legal="privacy">Privacy Policy</button>
+          <button type="button" class="footer-btn-link legal-trigger" data-legal="terms">Terms &amp; Conditions</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Tepaga qaytish" title="Yuqoriga">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- ==================== MODALS & DRAWERS ==================== -->
+
+  <!-- 1. Global Search Overlay -->
+  <div id="searchModal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Global qidiruv">
+    <div class="search-modal-panel glass-panel">
+      <div class="search-input-wrap">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="globalSearchInput" placeholder="Mahsulot nomi, toifa yoki narx bo‘yicha qidiring (masalan: S26 Ultra, OLED, $500)..." autocomplete="off" />
+        <button type="button" class="icon-btn close-modal" data-close="searchModal" aria-label="Qidiruvni yopish">&times;</button>
+      </div>
+      <div class="search-suggestions">
+        <span>Ommabop so‘rovlar:</span>
+        <button type="button" class="suggestion-chip" data-query="Galaxy S26 Ultra">Galaxy S26 Ultra</button>
+        <button type="button" class="suggestion-chip" data-query="Z Fold7">Z Fold7</button>
+        <button type="button" class="suggestion-chip" data-query="Neo QLED">Neo QLED</button>
+        <button type="button" class="suggestion-chip" data-query="Buds3 Pro">Buds3 Pro</button>
+        <button type="button" class="suggestion-chip" data-query="Odyssey">Odyssey Monitor</button>
+      </div>
+      <div id="globalSearchResults" class="search-results-area">
+        <!-- Live results injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Product Details Modal -->
+  <div id="productModal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mahsulot tafsilotlari">
+    <div class="product-modal-panel">
+      <button type="button" class="icon-btn modal-close-floating close-modal" data-close="productModal" aria-label="Yopish">&times;</button>
+      <div id="productModalBody" class="product-modal-body">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Shopping Cart Drawer -->
+  <aside id="cartDrawer" class="drawer drawer-right" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Xarid savati">
+    <div class="drawer-header">
+      <h3>Xarid Savati (<span id="drawerCartCount">0</span>)</h3>
+      <button type="button" class="icon-btn close-drawer" data-close="cartDrawer" aria-label="Savatni yopish">&times;</button>
+    </div>
+    <div id="cartItemsContainer" class="drawer-body cart-items">
+      <!-- Cart items rendered by JS -->
+    </div>
+    <div id="cartFooter" class="drawer-footer">
+      <div class="cart-summary-row">
+        <span>Jami mahsulotlar:</span>
+        <span id="cartSubtotal">$0</span>
+      </div>
+      <div class="cart-summary-row discount-row">
+        <span>Demo chegirma tejaldi:</span>
+        <span id="cartSaved">$0</span>
+      </div>
+      <div class="cart-summary-row total-row">
+        <span>Umumiy summa (Demo):</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+      <button type="button" id="checkoutBtn" class="btn btn-primary btn-block">Buyurtmani rasmiylashtirish (Demo)</button>
+      <button type="button" id="clearCartBtn" class="btn btn-ghost btn-block btn-sm">Savatni tozalash</button>
+    </div>
+  </aside>
+
+  <!-- 4. Wishlist Drawer -->
+  <aside id="wishlistDrawer" class="drawer drawer-right" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Sevimlilar ro‘yxati">
+    <div class="drawer-header">
+      <h3>Sevimlilar (<span id="drawerWishCount">0</span>)</h3>
+      <button type="button" class="icon-btn close-drawer" data-close="wishlistDrawer" aria-label="Sevimlilarni yopish">&times;</button>
+    </div>
+    <div id="wishlistContainer" class="drawer-body">
+      <!-- Wishlist items rendered by JS -->
+    </div>
+  </aside>
+
+  <!-- 5. Info / Account / Checkout Demo Modal -->
+  <div id="infoModal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Ma'lumot oynasi">
+    <div class="info-modal-panel">
+      <button type="button" class="icon-btn modal-close-floating close-modal" data-close="infoModal" aria-label="Yopish">&times;</button>
+      <div id="infoModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Modular JavaScript Files -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

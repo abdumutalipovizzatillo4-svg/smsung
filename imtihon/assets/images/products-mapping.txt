@@ -1,0 +1,44 @@
+﻿  'p-01': 'assets/images/products/p-01.jpg', // Samsung Galaxy S26 Ultra
+  'p-02': 'assets/images/products/p-02.jpg', // Samsung Galaxy S26+
+  'p-03': 'assets/images/products/p-03.jpg', // Samsung Galaxy S26
+  'p-04': 'assets/images/products/p-04.jpg', // Samsung Galaxy Z Fold7
+  'p-05': 'assets/images/products/p-05.jpg', // Samsung Galaxy Z Flip7
+  'p-06': 'assets/images/products/p-06.jpg', // Samsung Galaxy A56
+  'p-07': 'assets/images/products/p-07.jpg', // Samsung Galaxy A36
+  'p-08': 'assets/images/products/p-08.jpg', // Samsung Galaxy S25 Ultra
+  'p-09': 'assets/images/products/p-09.jpg', // Samsung Galaxy A26 5G
+  'p-10': 'assets/images/products/p-10.jpg', // Samsung Galaxy M56
+  'p-11': 'assets/images/products/p-11.jpg', // Galaxy Tab S11 Ultra
+  'p-12': 'assets/images/products/p-12.jpg', // Galaxy Tab S11
+  'p-13': 'assets/images/products/p-13.jpg', // Galaxy Tab S10 FE
+  'p-14': 'assets/images/products/p-14.jpg', // Galaxy Tab A9+ Wi-Fi
+  'p-15': 'assets/images/products/p-15.jpg', // Galaxy Watch Ultra
+  'p-16': 'assets/images/products/p-16.jpg', // Galaxy Watch8
+  'p-17': 'assets/images/products/p-17.jpg', // Galaxy Watch8 Classic
+  'p-18': 'assets/images/products/p-18.jpg', // Galaxy Fit3
+  'p-19': 'assets/images/products/p-19.jpg', // Galaxy Buds3 Pro
+  'p-20': 'assets/images/products/p-20.jpg', // Galaxy Buds3
+  'p-21': 'assets/images/products/p-21.jpg', // Galaxy Buds FE
+  'p-22': 'assets/images/products/p-22.jpg', // Samsung Neo QLED 8K QN900
+  'p-23': 'assets/images/products/p-23.jpg', // Samsung Neo QLED 4K QN90
+  'p-24': 'assets/images/products/p-24.jpg', // Samsung OLED S95D 65"
+  'p-25': 'assets/images/products/p-25.jpg', // Samsung The Frame 55"
+  'p-26': 'assets/images/products/p-26.jpg', // Samsung Crystal UHD DU8000
+  'p-27': 'assets/images/products/p-27.jpg', // Samsung Odyssey OLED G9 49"
+  'p-28': 'assets/images/products/p-28.jpg', // Samsung Odyssey Neo G8 32"
+  'p-29': 'assets/images/products/p-29.jpg', // Samsung Odyssey G5 27"
+  'p-30': 'assets/images/products/p-30.jpg', // Samsung Smart Monitor M8 32"
+  'p-31': 'assets/images/products/p-31.jpg', // Samsung ViewFinity S9 27" 5K
+  'p-35': 'assets/images/products/p-35.jpg', // Samsung Twin Cooling Top Freezer
+  'p-38': 'assets/images/products/p-38.jpg', // Samsung Bespoke AI Ecobubble 11kg
+  'p-39': 'assets/images/products/p-39.jpg', // Samsung Front Load AddWash 9kg
+  'p-40': 'assets/images/products/p-40.jpg', // Samsung Top Load Wobble 10kg
+  'p-42': 'assets/images/products/p-42.jpg', // Samsung Galaxy Book5 Pro 16"
+  'p-43': 'assets/images/products/p-43.jpg', // Samsung Galaxy Book5 Ultra
+  'p-44': 'assets/images/products/p-44.jpg', // Samsung Galaxy Book5 360
+  'p-45': 'assets/images/products/p-45.jpg', // Samsung Galaxy Book4 Edge 15"
+  'p-46': 'assets/images/products/p-46.jpg', // Samsung Galaxy Book4 Go
+  'p-47': 'assets/images/products/p-47.jpg', // Samsung 45W Super Fast Charger 2.0
+  'p-49': 'assets/images/products/p-49.jpg', // Galaxy S26 Ultra Kindsuit Case
+  'p-50': 'assets/images/products/p-50.jpg', // S Pen Pro Edition
+  'p-52': 'assets/images/products/p-52.jpg', // Samsung Portable SSD T9 2TB
